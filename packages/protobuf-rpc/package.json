@@ -1,6 +1,11 @@
 {
   "name": "@atls/protobuf-rpc",
   "version": "0.0.7",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/protobuf.git",
+    "directory": "packages/protobuf-rpc"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
