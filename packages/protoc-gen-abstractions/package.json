@@ -1,6 +1,11 @@
 {
   "name": "@atls/protoc-gen-abstractions",
   "version": "0.0.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/protobuf.git",
+    "directory": "packages/protoc-gen-abstractions"
+  },
   "license": "BSD-3-Clause",
   "bin": "bin/protoc-gen-abstractions",
   "files": [
